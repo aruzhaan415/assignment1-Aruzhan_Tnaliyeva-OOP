@@ -2,11 +2,11 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("=== Part 1: Students ===");
-        Student s1 = new Student("Alice Johnson", "S001", "Computer Science");
-        Student s2 = new Student("Bob Smith", "S002", "Mathematics");
-        Student s3 = new Student("Carol White", "S003", "Physics");
-        Student s4 = new Student("David Brown", "S004", "Computer Science");
-        Student s5 = new Student("Eva Green", "S005", "Biology");
+        Student s1 = new Student("Aruzhan Tnaliyeva", "S001", "Computer Science");
+        Student s2 = new Student("Alikhan Tulegenov", "S002", "Mathematics");
+        Student s3 = new Student("Alua Askhat", "S003", "Physics");
+        Student s4 = new Student("Amir Utezhanov", "S004", "Computer Science");
+        Student s5 = new Student("Gulnafis Serikova", "S005", "Biology");
 
         s1.updateGPA(3.8);
         s1.addCredits(90);
