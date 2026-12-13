@@ -69,7 +69,7 @@ public class Course{
         return best;
     }
     public String toString(){
-        return String.format("Course{name='%s',instructor='%s', enrolled=%d%d, averageGPA=%.2f}",
+        return String.format("Course{name='%s',instructor='%s', enrolled=%d/%d, averageGPA=%.2f}",
                 courseName,instructor,getEnrolledCount(),students.length, courseAverageGPA());
     }
 }
